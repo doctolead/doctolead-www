@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DISC en action — Formation SDR | Doctolead Academy</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <style>
+      .course-shell{padding:48px 0 96px}.crumb{font:500 11px "DM Mono",monospace;color:#748083;text-decoration:none}.course-head{display:grid;grid-template-columns:1fr .75fr;gap:64px;padding:65px 0 55px;border-bottom:1px solid var(--line)}.course-head h1{font-size:clamp(44px,5.5vw,76px);letter-spacing:-4.5px;line-height:.98;margin:17px 0 24px}.course-head h1 em{font:400 1em Georgia,serif}.course-head>div>p:not(.eyebrow){font-size:16px;line-height:1.7;color:#657075;max-width:520px}.course-card{background:var(--ink);border-radius:16px;color:#fff;padding:28px;align-self:end}.course-card .eyebrow{color:#b8c5bc}.course-card strong{display:block;font-size:26px;letter-spacing:-1.4px;margin:8px 0 23px}.course-meta{display:flex;border-top:1px solid #45545b;padding-top:17px;gap:30px}.course-meta span{font:500 10px "DM Mono",monospace;color:#c5d0c8}.course-meta b{display:block;color:var(--lime);margin-top:5px;font:500 13px Manrope,sans-serif}.course-grid{display:grid;grid-template-columns:270px 1fr;gap:64px;padding-top:62px}.course-nav{border-right:1px solid var(--line);padding-right:30px}.course-nav p{font:500 10px "DM Mono",monospace;letter-spacing:.7px;color:#727e81}.course-nav a{display:block;text-decoration:none;color:#687377;font-size:12px;line-height:1.35;padding:14px 0;border-bottom:1px solid var(--line)}.course-nav a.active{color:var(--ink);font-weight:800}.course-nav a span{display:inline-grid;place-items:center;width:19px;height:19px;border-radius:50%;margin-right:9px;font:500 9px "DM Mono",monospace;background:#dce9a5;color:#374321}.course-content{max-width:730px}.course-content h2{font-size:42px;letter-spacing:-2.7px;line-height:1.05;margin:0 0 18px}.course-content>p{font-size:15px;line-height:1.75;color:#58656a}.objective{background:#e8f4b8;border-radius:11px;padding:23px 25px;margin:32px 0}.objective strong{font:500 10px "DM Mono",monospace;letter-spacing:.6px}.objective p{font-size:14px;line-height:1.6;margin:9px 0 0}.disc-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:13px;margin:35px 0}.disc-type{border-radius:11px;padding:20px;min-height:158px}.disc-type span{font:500 10px "DM Mono",monospace;letter-spacing:.8px}.disc-type h3{font-size:22px;letter-spacing:-1.3px;margin:9px 0 7px}.disc-type p{font-size:12px;line-height:1.55;margin:0;color:#485457}.d{background:#ffddd4}.i{background:#eeeafa}.s{background:#dcecf2}.c{background:#e8f4b8}.script{background:#fff;border:1px solid var(--line);border-radius:12px;padding:24px;margin-top:38px;box-shadow:0 10px 30px #142d3210}.script-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:17px}.script-top span{font:500 10px "DM Mono",monospace;letter-spacing:.6px;color:#657176}.script-top b{font-size:11px;background:#ffebe6;color:#c45848;border-radius:20px;padding:5px 9px}.dialogue{padding:12px 0;border-top:1px solid #edf0eb;display:flex;gap:12px}.dialogue i{font-style:normal;font:500 10px "DM Mono",monospace;background:var(--ink);color:var(--lime);height:25px;width:25px;border-radius:50%;display:grid;place-items:center}.dialogue:nth-of-type(3) i{background:var(--purple);color:#fff}.dialogue p{margin:2px 0 0;font-size:13px;line-height:1.55;color:#465156}.next-module{display:flex;justify-content:space-between;align-items:center;margin-top:55px;padding:23px;border-radius:11px;background:var(--ink);color:#fff}.next-module span{font:500 10px "DM Mono",monospace;color:#b4c1b8}.next-module strong{display:block;margin-top:5px;font-size:16px}.next-module a{color:var(--lime);text-decoration:none;font-size:13px;font-weight:800}@media(max-width:760px){.course-head,.course-grid{grid-template-columns:1fr;gap:30px}.course-nav{border:0;border-bottom:1px solid var(--line);padding:0 0 15px}.course-head{padding-top:40px}.course-head h1{font-size:51px}.disc-grid{grid-template-columns:1fr}.next-module{gap:15px}.course-shell{padding-bottom:55px}}
+    </style>
+    <style>
+      /* Codes couleurs DISC : D rouge, I jaune, S vert, C bleu */
+      .disc-type{border-left:7px solid transparent}
+      .disc-type.d{background:#fde3e1;border-color:#e64b45}.disc-type.d span,.disc-type.d h3{color:#a52e2a}
+      .disc-type.i{background:#fff3c9;border-color:#e7b419}.disc-type.i span,.disc-type.i h3{color:#8c6400}
+      .disc-type.s{background:#ddf3e5;border-color:#3d9a65}.disc-type.s span,.disc-type.s h3{color:#246b45}
+      .disc-type.c{background:#dfeeff;border-color:#3478c7}.disc-type.c span,.disc-type.c h3{color:#225b9f}
+      .course-nav a:nth-of-type(1) span{background:#fde3e1;color:#a52e2a}.course-nav a:nth-of-type(2) span{background:#fff3c9;color:#8c6400}.course-nav a:nth-of-type(3) span{background:#ddf3e5;color:#246b45}.course-nav a:nth-of-type(4) span{background:#dfeeff;color:#225b9f}
+    </style>
+    <style>
+      .nav-actions{display:flex;align-items:center;gap:10px}
+      @page{size:A4 landscape;margin:10mm}
+      @media print{
+        *{-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important}
+        .nav{height:48px}.nav-actions,.crumb{display:none!important}
+        .course-shell{padding:8px 0 0}.course-head{gap:24px;padding:20px 0 28px}
+        .course-head h1{font-size:48px}.course-card{padding:20px}
+        .course-grid{display:block;padding-top:28px}.course-nav{display:none}.course-content{max-width:none}
+        .course-content>section{break-before:page;page-break-before:always}
+        .disc-grid,.disc-type,.script,.objective,.next-module{break-inside:avoid;page-break-inside:avoid}
+        .next-module{margin-top:34px}
+      }
+    </style>
+  </head>
+  <body>
+    <header class="nav wrap"><a class="brand" href="index.html"><span class="brand-mark">d</span>Doctolead Academy</a><div class="nav-actions"><a class="button button-small" href="formation-disc-sdr.pdf" download>Télécharger le PDF <span>↓</span></a><a class="button button-small" href="formation-bi.html">Formation 02 <span>→</span></a></div></header>
+    <main class="wrap course-shell">
+      <a class="crumb" href="index.html">← RETOUR À L’ACCUEIL</a>
+      <section class="course-head">
+        <div><p class="eyebrow"><span class="pulse"></span> DOCTOLEAD ACADEMY · FORMATION 01</p><h1>DISC en action<br /><em>— Formation SDR</em></h1><p>Adaptez votre prospection au profil de votre interlocuteur pour capter son attention, créer la confiance et obtenir davantage de rendez-vous qualifiés.</p></div>
+        <aside class="course-card"><p class="eyebrow">VOTRE PREMIÈRE FORMATION</p><strong>Comprendre. Adapter. Convertir.</strong><div class="course-meta"><span>DURÉE<b>45 min</b></span><span>NIVEAU<b>SDR</b></span><span>FORMAT<b>Pratique</b></span></div></aside>
+      </section>
+      <section class="course-grid">
+        <aside class="course-nav"><p>AU PROGRAMME</p><a class="active" href="#module-1"><span>01</span>Lire les 4 profils DISC</a><a href="#module-2"><span>02</span>Adapter son accroche</a><a href="#module-3"><span>03</span>Gérer les objections</a><a href="#module-4"><span>04</span>Décrocher le rendez-vous</a></aside>
+        <article class="course-content" id="module-1">
+          <p class="eyebrow">MODULE 01 · 10 MIN</p><h2>Le DISC n’est pas une étiquette.<br />C’est un <em>mode d’emploi.</em></h2>
+          <p>En outbound, vous avez quelques secondes pour donner une raison à votre prospect de rester dans la conversation. Le DISC vous aide à reconnaître ce qui l’intéresse, ce qui le rassure et le langage qui déclenche une réponse.</p>
+          <div class="objective"><strong>OBJECTIF À LA FIN DU MODULE</strong><p>Identifier les quatre profils et choisir le ton, la preuve et le call-to-action qui leur correspondent.</p></div>
+          <div class="disc-grid">
+            <article class="disc-type d"><span>D · DOMINANCE</span><h3>Aller droit au but</h3><p>Décide vite, cherche un résultat. Parlez impact, vitesse et bénéfice business.</p></article>
+            <article class="disc-type i"><span>I · INFLUENCE</span><h3>Créer l’élan</h3><p>Énergique, relationnel, visible. Parlez idées, équipes et opportunités.</p></article>
+            <article class="disc-type s"><span>S · STABILITÉ</span><h3>Installer la confiance</h3><p>Attentif et collaboratif. Parlez accompagnement, simplicité et sérénité.</p></article>
+            <article class="disc-type c"><span>C · CONFORMITÉ</span><h3>Donner les preuves</h3><p>Analytique et précis. Parlez méthode, données et critères objectifs.</p></article>
+          </div>
+          <div class="script" id="module-2"><div class="script-top"><span>MISE EN SITUATION · PROFIL D</span><b>À REJOUER EN BINÔME</b></div><div class="dialogue"><i>SDR</i><p>« Bonjour Léa. Je vous appelle car nous aidons des équipes comme la vôtre à réduire le temps de qualification de 30 %. Est-ce un sujet prioritaire ce trimestre ? »</p></div><div class="dialogue"><i>D</i><p>« Peut-être. Concrètement, comment ? »</p></div><div class="dialogue"><i>SDR</i><p>« Je vous montre le process en 15 minutes, avec un exemple dans votre secteur. Vous êtes plutôt disponible mardi ou jeudi ? »</p></div></div>
+
+          <section style="margin-top:72px"><p class="eyebrow">MODULE 02 · 12 MIN</p><h2>Une accroche qui parle<br />à la <em>bonne personne.</em></h2><p>Ne changez pas votre offre. Changez la manière de l’amener. Avant chaque appel, choisissez une hypothèse sur le profil de votre prospect et préparez une phrase d’ouverture adaptée.</p><div class="objective"><strong>LA RÈGLE DES 3 ÉLÉMENTS</strong><p><b>Un contexte observable</b> + <b>un bénéfice adapté au profil</b> + <b>une question courte</b>. Votre objectif n’est pas de présenter toute votre solution : il est d’obtenir le droit de poursuivre.</p></div><div class="disc-grid"><article class="disc-type d"><span>POUR LE D</span><h3>Résultat d’abord</h3><p>« J’ai une idée pour raccourcir votre cycle de vente. Je vous la partage en 30 secondes ? »</p></article><article class="disc-type i"><span>POUR LE I</span><h3>Vision & énergie</h3><p>« Votre équipe a l’air en plein mouvement. Comment vous gardez tout le monde aligné ? »</p></article><article class="disc-type s"><span>POUR LE S</span><h3>Sécurité & soutien</h3><p>« Beaucoup d’équipes cherchent à fluidifier ce passage sans bouleverser leurs habitudes. C’est aussi votre cas ? »</p></article><article class="disc-type c"><span>POUR LE C</span><h3>Preuve & méthode</h3><p>« Nous avons analysé trois leviers qui réduisent ce coût. Souhaitez-vous voir le benchmark ? »</p></article></div></section>
+
+          <section style="margin-top:72px" id="module-3"><p class="eyebrow">MODULE 03 · 13 MIN</p><h2>L’objection est une<br /><em>porte d’entrée.</em></h2><p>Une objection ne se combat pas. Elle s’explore. Votre rôle est de comprendre si elle cache un manque de temps, de priorité, de confiance ou simplement d’information.</p><div class="script"><div class="script-top"><span>LE CADRE A.C.C.</span><b>À UTILISER À L’ORAL</b></div><div class="dialogue"><i>A</i><p><b>Accueillir</b> — « Je comprends, vous n’avez probablement pas envie d’ajouter un sujet de plus à votre agenda. »</p></div><div class="dialogue"><i>C</i><p><b>Clarifier</b> — « Quand vous dites que ce n’est pas le moment, c’est plutôt une question de priorité ou de ressources ? »</p></div><div class="dialogue"><i>C</i><p><b>Connecter</b> — « Justement, l’échange sert à vous montrer comment les équipes comparables gagnent du temps sur ce point. »</p></div></div><div class="objective"><strong>ENTRAÎNEMENT</strong><p>En binôme, prenez les objections « Envoyez-moi un email », « On a déjà une solution » et « Pas de budget ». Répondez sans argumenter pendant les 10 premières secondes : questionnez d’abord.</p></div></section>
+
+          <section style="margin-top:72px" id="module-4"><p class="eyebrow">MODULE 04 · 10 MIN</p><h2>Le rendez-vous se<br /><em>propose, il ne se mendie pas.</em></h2><p>La meilleure prise de rendez-vous est précise, courte et facile à accepter. Elle se conclut toujours par deux créneaux. Évitez les « est-ce que ça vous intéresserait ? » : guidez votre interlocuteur vers la prochaine étape.</p><div class="script"><div class="script-top"><span>LE SCRIPT DE CONCLUSION</span><b>15 MIN · SANS ENGAGEMENT</b></div><div class="dialogue"><i>SDR</i><p>« Au vu de ce que vous venez de me dire, le plus utile est de vous montrer comment d’autres équipes ont traité ce sujet. Ce sera 15 minutes, avec un exemple concret pour votre contexte. »</p></div><div class="dialogue"><i>SDR</i><p>« J’ai mardi à 11 h ou jeudi à 14 h. Quel créneau vous conviendrait le mieux ? »</p></div></div><div class="objective"><strong>CHECKLIST AVANT DE RACROCHER</strong><p>✓ Le problème est reformulé · ✓ La valeur du rendez-vous est claire · ✓ La durée est annoncée · ✓ Deux créneaux sont proposés · ✓ L’invitation est envoyée pendant l’appel.</p></div></section>
+          <div class="next-module"><div><span>FORMATION TERMINÉE</span><strong>Bravo : vous avez les bases d’un outbound adapté à chaque profil.</strong></div><a href="index.html">Retour au parcours →</a></div>
+        </article>
+      </section>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,33 @@
+[Script Info]
+Title: Agent IA Doctolead Agent — Social video
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Kicker,Arial,23,&HFF9AEFDF,&H000000FF,&H0013252D,&H00000000,1,0,0,0,100,100,2,0,1,0,0,8,70,70,1730,1
+Style: Headline,Arial,69,&HFFFFFFFF,&H000000FF,&H0013252D,&H00000000,1,0,0,0,100,100,0,0,1,0,0,8,70,70,130,1
+Style: Copy,Arial,36,&HFFF1F7F5,&H000000FF,&H0013252D,&H00000000,0,0,0,0,100,100,0,0,1,0,0,8,70,70,325,1
+Style: Brand,Arial,32,&HFF9AEFDF,&H000000FF,&H0013252D,&H00000000,1,0,0,0,100,100,1,0,1,0,0,8,70,70,1650,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.10,0:00:03.70,Kicker,,0,0,0,,AGENT IA · INTELLIGENCE COMMERCIALE
+Dialogue: 0,0:00:00.10,0:00:03.70,Headline,,0,0,0,,L’information ne manque pas.
+Dialogue: 0,0:00:02.00,0:00:04.30,Headline,,0,0,0,,L’avance, oui.
+Dialogue: 0,0:00:04.30,0:00:09.50,Kicker,,0,0,0,,LES DONNÉES DU GROUPE, EN ACTION
+Dialogue: 0,0:00:04.30,0:00:09.50,Headline,,0,0,0,,Chaque signal devientNune opportunité à travailler.
+Dialogue: 0,0:00:09.50,0:00:14.30,Kicker,,0,0,0,,DÉTECTION EN AMONT
+Dialogue: 0,0:00:09.50,0:00:14.30,Headline,,0,0,0,,Projets publics & privés.NConstruction. Rénovation. Immobilier.
+Dialogue: 0,0:00:14.30,0:00:19.70,Kicker,,0,0,0,,ANALYSE AUTOMATIQUE
+Dialogue: 0,0:00:14.30,0:00:19.70,Headline,,0,0,0,,DCE. CCTP. Cahiers des charges.NLe besoin devient clair.
+Dialogue: 0,0:00:19.70,0:00:25.10,Kicker,,0,0,0,,CIRCUIT DE DÉCISION
+Dialogue: 0,0:00:19.70,0:00:25.10,Headline,,0,0,0,,Qui appeler ?NQui peut faire avancer l’affaire ?
+Dialogue: 0,0:00:25.10,0:00:30.70,Kicker,,0,0,0,,POUR VOS SDR
+Dialogue: 0,0:00:25.10,0:00:30.70,Headline,,0,0,0,,Le bon contact.NLe bon angle. La bonne action.
+Dialogue: 0,0:00:30.70,0:00:36.70,Kicker,,0,0,0,,LE BÉNÉFICE
+Dialogue: 0,0:00:30.70,0:00:36.70,Headline,,0,0,0,,Moins de recherche.NPlus de rendez-vous. Plus de pipeline.
+Dialogue: 0,0:00:36.70,0:00:41.00,Brand,,0,0,0,,Doctolead Agent
+Dialogue: 0,0:00:36.70,0:00:41.00,Headline,,0,0,0,,Nos données,Nvotre avantage.
